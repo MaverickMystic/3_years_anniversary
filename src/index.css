@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@font-face{
+  font-family: pixel;
+   
+  src: url(/fonts/PressStart2P-Regular.ttf);
+}
+@font-face{
+  font-family: blocky;
+  src:url(/fonts/Anton-Regular.ttf);
+}
+@font-face{
+  font-family: love-letter;
+  src: url(/fonts/WDXLLubrifontTC-Regular.ttf);
+}
+@theme {
+  --font-pixel:pixel,"sans serif";
+ --font-blocky:blocky,"sans serif";
+ --font-love-letter:love-letter,"sans serif";
+}
+
+
